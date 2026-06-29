@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+/finance_erp/frontend/node_modules/
+/finance_erp/frontend/dist/
+/finance_erp/frontend/build/
+/finance_erp/venv/
+venv/
+.venv/
+env/
+
+# SQLite databases (generated dynamically on startup)
+*.db
+*.db-journal
+*.sqlite3
+
+# Logs
+*.log
+finance_erp/backend.log
+finance_erp/frontend.log
+finance_erp/svr_stderr.log
+finance_erp/svr_stdout.log
+finance_erp/backend_err.log
+finance_erp/backend_out.log
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / IDE cache
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.suo
+*.ntuser*
+*.tsbuildinfo
